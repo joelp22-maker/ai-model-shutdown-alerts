@@ -1,0 +1,56 @@
+name: alerts
+
+# Hourly: read the registry on referencesource.org, post what changed to the
+# provider issues, cut the weekly release, and commit what was told. A run that
+# finds nothing new changes nothing.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Tell even when more than 60 dates changed at once (after somebody has looked)'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: alerts
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Self-test
+        run: python3 test_alerts.py
+
+      # The site's own sender (model lists told to a Slack, Discord, Google
+      # Chat or ntfy channel) has no clock; this is one. Safe to call any
+      # number of times: it answers "not due" until six hours have passed.
+      - name: Wake the channel sender on the site
+        run: curl -sS -m 30 -A "referencesource-selfcheck/1.0 (ai-model-shutdown-alerts; scheduled job)" https://referencesource.org/models/watch/sweep || true
+
+      - name: Read the registry and tell what changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python3 alerts.py --apply $FORCE
+
+      - name: Keep what was told
+        run: |
+          git config user.name "referencesource (automated)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data README.md
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Registry as read on $(date -u +%F)"
+            git push -q
+          fi
