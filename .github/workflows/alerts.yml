@@ -33,11 +33,15 @@ jobs:
       - name: Self-test
         run: python3 test_alerts.py
 
-      # The site's own sender (model lists told to a Slack, Discord, Google
-      # Chat or ntfy channel) has no clock; this is one. Safe to call any
-      # number of times: it answers "not due" until six hours have passed.
-      - name: Wake the channel sender on the site
-        run: curl -sS -m 30 -A "referencesource-selfcheck/1.0 (ai-model-shutdown-alerts; scheduled job)" https://referencesource.org/models/watch/sweep || true
+      # The site's own senders (a model list, or one sentence on a page, told
+      # to a Slack, Discord, Google Chat or ntfy channel) have no clock; this
+      # is one. Safe to call any number of times: each answers "not due" until
+      # its own interval has passed.
+      - name: Wake the channel senders on the site
+        run: |
+          UA="referencesource-selfcheck/1.0 (ai-model-shutdown-alerts; scheduled job)"
+          curl -sS -m 30 -A "$UA" https://referencesource.org/models/watch/sweep || true
+          curl -sS -m 60 -A "$UA" https://referencesource.org/sentence/sweep || true
 
       - name: Read the registry and tell what changed
         env:

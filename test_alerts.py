@@ -127,7 +127,7 @@ def main():
     # 5. A week on, the release carries the week's changes and empties the queue.
     gh = FakeGh(issues=gh.issues, releases=gh.releases)
     s3, _, rep = run(moved, s2, today="2026-12-14", gh=gh)
-    ok(len(gh.did("release", "create")) == 1 and "1 date published, 1 moved, 1 withdrawn" in rep["release"],
+    ok(len(gh.did("release", "create")) == 1 and "1 new date, 1 moved, 1 withdrawn" in rep["release"],
        "the weekly release counts the week: %r" % rep["release"])
     ok(s3["pending"] == [] and s3["last_release"] == "2026-12-14", "the queue is emptied")
 
@@ -135,6 +135,23 @@ def main():
     rekey = copy.deepcopy(base)
     rekey["models"]["alpha"]["records"] = [rec("alpha", "OpenAI", "2027-03-01", platform="OpenAI API")]
     ok(run(rekey, s0)[2]["events"] == 0, "a record we re-labelled is not a provider's announcement")
+
+    near = copy.deepcopy(base)
+    near["models"]["soon"]["records"] = [rec("soon", "OpenAI", "2026-12-20", platform="OpenAI API")]
+    ok(run(near, s0)[2]["events"] == 0, "and a re-labelled record inside 30 days gets no reminder for it")
+
+    # 6b. So is one we moved under another model key, even a run later, when
+    # the provider and the id it prints are the same.
+    other = copy.deepcopy(base)
+    other["models"]["openai-alpha"] = {"id": "openai-alpha", "records": [rec("Alpha", "OpenAI", "2027-03-01")]}
+    del other["models"]["alpha"]
+    ok(run(other, s0)[2]["events"] == 0, "a record moved to another model key is not news")
+    gone_first = copy.deepcopy(base)
+    del gone_first["models"]["alpha"]
+    ok(run(other, run(gone_first, s0)[0])[2]["events"] == 0, "nor when the move takes two runs")
+    stranger = copy.deepcopy(gone_first)
+    stranger["models"]["gamma"] = {"id": "gamma", "records": [rec("gamma", "Mistral AI", "2027-03-01")]}
+    ok(run(stranger, s0)[2]["events"] == 1, "but another provider's model with the same date is news")
 
     # 7. A record that leaves and comes back unchanged is silent both times; changed, it is a move.
     left = copy.deepcopy(base)

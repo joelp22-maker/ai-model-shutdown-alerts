@@ -108,31 +108,39 @@ def diff(state, rows, today):
     """-> (events, new_vals, new_told, new_ghosts). Pure."""
     old = state.get("vals") or {}
     had = set(state.get("told") or [])
+    # Records we held and no longer do, with the date each carried and the day
+    # it left. One that left this very run is among them.
     ghosts = dict(state.get("ghosts") or {})
-    # Dates of records that left this run, per model: a re-key of ours.
-    vanished = {}
     for k, date in old.items():
         if k not in rows:
-            vanished.setdefault(k.split(SEP)[0], []).append(date)
             ghosts[k] = [date, today]
+
+    def kin(a, b):
+        """The same record under another label of ours: the same model, or the
+        same provider printing the same id."""
+        pa, pb = a.split(SEP), b.split(SEP)
+        return pa[0] == pb[0] or (pa[2] == pb[2] and pa[1].lower() == pb[1].lower())
+
     vals, told, events = {}, [], []
     for k, r in rows.items():
         date = r["shutdown"]
         vals[k] = date
         said = False
         if k not in old:
-            pool = vanished.get(r["model"], [])
             ghost = ghosts.pop(k, None)
-            if date in pool:
-                pool.remove(date)                      # ours, re-keyed: silent
-            elif ghost is not None and ghost[0] == date:
-                pass                                   # left and came back unchanged: silent
-            elif ghost is not None and date and not r["gone"]:
-                events.append(event("moved" if ghost[0] else "new", r, ghost[0]))
-                said = True
-            elif date and not r["gone"]:
-                events.append(event("new", r))
-                said = True
+            if ghost is not None:
+                # It left and came back. Unchanged: silent. Changed: a move.
+                if ghost[0] != date and date and not r["gone"]:
+                    events.append(event("moved" if ghost[0] else "new", r, ghost[0]))
+                said = True                            # either way, no reminder on top
+            else:
+                twin = next((g for g in ghosts if ghosts[g][0] == date and kin(g, k)), None)
+                if twin is not None:
+                    del ghosts[twin]                   # ours, re-keyed: silent,
+                    said = True                        # and its reminders count as sent
+                elif date and not r["gone"]:
+                    events.append(event("new", r))
+                    said = True
         elif old[k] != date:
             if date and not r["gone"]:
                 events.append(event("moved" if old[k] else "new", r, old[k]))
@@ -199,7 +207,8 @@ def where(e):
 def line(e, with_quote=True):
     head = "- {} on {}: ".format(code(e["id"]), where(e))
     if e["type"] == "new":
-        body = "a shutdown date is published: **{}** ({}).".format(nice(e["shutdown"]), in_days(e["days_left"]))
+        body = "the provider's page now carries a shutdown date: **{}** ({}).".format(
+            nice(e["shutdown"]), in_days(e["days_left"]))
     elif e["type"] == "moved":
         body = "the shutdown date moved from {} to **{}** ({}).".format(
             nice(e["was"]), nice(e["shutdown"]), in_days(e["days_left"]))
@@ -290,8 +299,8 @@ def release_text(pending, rows, today, first):
         title = "{}: first list. {} in the next 30 days".format(
             nice(today), plural(len(soon), "shutdown", "shutdowns"))
     else:
-        title = "{}: {} published, {} moved, {} withdrawn; {} in the next 30 days".format(
-            nice(today), plural(c["new"], "date", "dates"), c["moved"], c["withdrawn"],
+        title = "{}: {}, {} moved, {} withdrawn; {} in the next 30 days".format(
+            nice(today), plural(c["new"], "new date", "new dates"), c["moved"], c["withdrawn"],
             plural(len(soon), "shutdown", "shutdowns"))
     body = []
     news = [e for e in pending if e["type"] in c]
