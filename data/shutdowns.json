@@ -4,18 +4,6 @@
  "note": "Dated shutdowns still ahead. Each row is one provider's own statement; quote is the passage on source that says so.",
  "shutdowns": [
   {
-   "shutdown": "2026-12-08",
-   "id": "gpt-chat-latest",
-   "provider": "Microsoft Azure / Foundry",
-   "platform": "Azure / Microsoft Foundry",
-   "version": "2026-05-28",
-   "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-chat-latest | 2026-05-28 | Preview | 2026-12-08 | — |",
-   "checked": "2026-12-07",
-   "page": "https://referencesource.org/models/gpt-chat-latest/"
-  },
-  {
    "shutdown": "2026-12-09",
    "id": "Ministral-3B",
    "provider": "Microsoft Azure / Foundry",

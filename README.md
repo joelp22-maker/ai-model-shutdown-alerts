@@ -23,13 +23,13 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 <!-- upcoming:start -->
 
-**As of 8 Dec 2026: 267 dated shutdowns still ahead across 10 providers; 40 in the next 30 days, 126 in the next 90.**
+**As of 8 Dec 2026: 266 dated shutdowns still ahead across 10 providers; 39 in the next 30 days, 125 in the next 90.**
 
 ### One provider only
 
 | Provider | Dated shutdowns ahead | Subscribe |
 |---|---|---|
-| Microsoft Azure / Foundry | 139 | [issue #7](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/7) |
+| Microsoft Azure / Foundry | 138 | [issue #7](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/7) |
 | OpenAI | 59 | [issue #9](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/9) |
 | AWS Bedrock | 37 | [issue #1](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/1) |
 | Google (Vertex AI) | 8 | [issue #5](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/5) |
@@ -44,7 +44,6 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 | Shuts down | In | Model | Where | Replacement named | Provider's page |
 |---|---|---|---|---|---|
-| 2026-12-08 | 0 d | [`gpt-chat-latest`](https://referencesource.org/models/gpt-chat-latest/) | Microsoft Azure / Foundry, version 2026-05-28 |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2026-12-09 | 1 d | [`Ministral-3B`](https://referencesource.org/models/ministral-3b/) | Microsoft Azure / Foundry | `ministral-ministral-4b-instruct` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2026-12-09 | 1 d | [`mistral-medium-2505`](https://referencesource.org/models/mistral-medium-2505/) | Microsoft Azure / Foundry | `mistral-medium-3-5` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2026-12-09 | 1 d | [`deepseek-ai/DeepSeek-V4-Pro-0813`](https://referencesource.org/models/deepseek-v4-pro-0813/) | Together AI serverless inference | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | [source](https://docs.together.ai/docs/deprecations.md) |
