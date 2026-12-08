@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "about": "https://referencesource.org/models/",
  "note": "Dated shutdowns still ahead. Each row is one provider's own statement; quote is the passage on source that says so.",
  "shutdowns": [
@@ -12,7 +12,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-chat-latest | 2026-05-28 | Preview | 2026-12-08 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-chat-latest/"
   },
   {
@@ -24,7 +24,7 @@
    "replacement": "ministral-ministral-4b-instruct",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Ministral-3B | 1 | GA | 2026-12-09 | ministral-ministral-4b-instruct |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/ministral-3b/"
   },
   {
@@ -36,7 +36,7 @@
    "replacement": "mistral-medium-3-5",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| mistral-medium-2505 | 1 | GA | 2026-12-09 | mistral-medium-3-5 |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mistral-medium-2505/"
   },
   {
@@ -237,10 +237,10 @@
    "provider": "Google (Vertex AI)",
    "platform": "",
    "version": "",
-   "replacement": "",
+   "replacement": "gemini-3.8-live",
    "source": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versioning",
-   "quote": "gemini-live-2.5-flash-native-audio | December 12, 2025 | December 13, 2026 | |",
-   "checked": "2026-10-13",
+   "quote": "gemini-live-2.5-flash-native-audio | December 12, 2025 | December 13, 2026 | gemini-3.8-live |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gemini-live-2.5-flash-native-audio/"
   },
   {
@@ -252,7 +252,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-parse-v5 | 1 | Preview | 2026-12-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-parse-v5/"
   },
   {
@@ -264,7 +264,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| DeepSeek-V4-Pro-0813 | 2026-08-13 | Preview | 2026-12-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/deepseek-v4-pro-0813/"
   },
   {
@@ -276,7 +276,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| DeepSeek-V4.1-Flash | 2026-09-10 | Preview | 2026-12-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/deepseek-v4.1-flash/"
   },
   {
@@ -288,7 +288,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| tts | 001 | Preview | 2026-12-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/tts/"
   },
   {
@@ -300,7 +300,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| tts-hd | 001 | GA | 2026-12-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/tts-hd/"
   },
   {
@@ -312,7 +312,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| whisper | 001 | GA | 2026-12-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/whisper/"
   },
   {
@@ -352,6 +352,18 @@
    "page": "https://referencesource.org/models/gemini-3.1-flash-tts-preview/"
   },
   {
+   "shutdown": "2026-12-31",
+   "id": "codestral-2508",
+   "provider": "Mistral AI",
+   "platform": "",
+   "version": "",
+   "replacement": "",
+   "source": "https://docs.mistral.ai/getting-started/models/models_overview/",
+   "quote": "Codestral | 25.08 | codestral-2508 codestral-latest | Nov 30, 2026 | Dec 31, 2026 | - |",
+   "checked": "2026-12-07",
+   "page": "https://referencesource.org/models/codestral-2508/"
+  },
+  {
    "shutdown": "2027-01-05",
    "id": "FLUX-1.1-pro",
    "provider": "Microsoft Azure / Foundry",
@@ -360,7 +372,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| FLUX-1.1-pro | 1 | GA | 2027-01-05 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/flux-1.1-pro/"
   },
   {
@@ -372,7 +384,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| FLUX.1-Kontext-pro | 1 | GA | 2027-01-05 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/flux.1-kontext-pro/"
   },
   {
@@ -552,7 +564,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-chat-latest | 2026-08-06 | Preview | 2027-01-12 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-chat-latest/"
   },
   {
@@ -564,8 +576,20 @@
    "replacement": "gpt-5.1 (2025-11-13)",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4o | 2024-05-13 | Deprecated | 2027-01-14^2^ | gpt-5.1 (2025-11-13) |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o/"
+  },
+  {
+   "shutdown": "2027-01-14",
+   "id": "gpt-4.1",
+   "provider": "OpenAI",
+   "platform": "",
+   "version": "",
+   "replacement": "gpt-6-luna",
+   "source": "https://developers.openai.com/api/docs/deprecations.md",
+   "quote": "| **Jan 14, 2027** | GPT-4.1 (`gpt-4.1-2025-04-14`)                                                                                        | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "checked": "2026-12-07",
+   "page": "https://referencesource.org/models/gpt-4.1/"
   },
   {
    "shutdown": "2027-01-14",
@@ -581,6 +605,18 @@
   },
   {
    "shutdown": "2027-01-14",
+   "id": "gpt-4.1-mini",
+   "provider": "OpenAI",
+   "platform": "",
+   "version": "",
+   "replacement": "gpt-6-luna",
+   "source": "https://developers.openai.com/api/docs/deprecations.md",
+   "quote": "| **Jan 14, 2027** | GPT-4.1 mini (`gpt-4.1-mini-2025-04-14`)                                                                              | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "checked": "2026-12-07",
+   "page": "https://referencesource.org/models/gpt-4.1-mini/"
+  },
+  {
+   "shutdown": "2027-01-14",
    "id": "gpt-4.1-mini-2025-04-14",
    "provider": "OpenAI",
    "platform": "",
@@ -593,6 +629,18 @@
   },
   {
    "shutdown": "2027-01-14",
+   "id": "gpt-4o",
+   "provider": "OpenAI",
+   "platform": "",
+   "version": "",
+   "replacement": "gpt-6-luna",
+   "source": "https://developers.openai.com/api/docs/deprecations.md",
+   "quote": "| **Jan 14, 2027** | GPT-4o (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`)        | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "checked": "2026-12-07",
+   "page": "https://referencesource.org/models/gpt-4o/"
+  },
+  {
+   "shutdown": "2027-01-14",
    "id": "gpt-4o-2024-08-06",
    "provider": "OpenAI",
    "platform": "",
@@ -638,6 +686,18 @@
    "quote": "| **Jan 14, 2027** | GPT-4o (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`)        | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
    "checked": "2026-12-06",
    "page": "https://referencesource.org/models/gpt-4o-2024-11-20/"
+  },
+  {
+   "shutdown": "2027-01-14",
+   "id": "gpt-4o-mini",
+   "provider": "OpenAI",
+   "platform": "",
+   "version": "",
+   "replacement": "gpt-6-luna",
+   "source": "https://developers.openai.com/api/docs/deprecations.md",
+   "quote": "| **Jan 14, 2027** | GPT-4o mini (`gpt-4o-mini-2024-07-18`)                                                                                | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "checked": "2026-12-07",
+   "page": "https://referencesource.org/models/gpt-4o-mini/"
   },
   {
    "shutdown": "2027-01-14",
@@ -660,7 +720,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-opus-5-5-fast | 2 | GA | 2027-01-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-opus-5-5-fast/"
   },
   {
@@ -672,7 +732,7 @@
    "replacement": "microsoft--phi-4 (Foundry Managed Compute)",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Phi-4 | — | GA | 2027-01-17 | microsoft--phi-4 (Foundry Managed Compute) |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/phi-4/"
   },
   {
@@ -684,7 +744,7 @@
    "replacement": "microsoft--phi-4 (Foundry Managed Compute)",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Phi-4-mini-instruct | — | GA | 2027-01-17 | microsoft--phi-4 (Foundry Managed Compute) |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/phi-4-mini-instruct/"
   },
   {
@@ -696,7 +756,7 @@
    "replacement": "microsoft--phi-4 (Foundry Managed Compute)",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Phi-4-mini-reasoning | — | GA | 2027-01-17 | microsoft--phi-4 (Foundry Managed Compute) |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/phi-4-mini-reasoning/"
   },
   {
@@ -708,7 +768,7 @@
    "replacement": "microsoft--phi-4 (Foundry Managed Compute)",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Phi-4-multimodal-instruct | — | GA | 2027-01-17 | microsoft--phi-4 (Foundry Managed Compute) |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/phi-4-multimodal-instruct/"
   },
   {
@@ -720,7 +780,7 @@
    "replacement": "microsoft--phi-4 (Foundry Managed Compute)",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Phi-4-reasoning | — | GA | 2027-01-17 | microsoft--phi-4 (Foundry Managed Compute) |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/phi-4-reasoning/"
   },
   {
@@ -732,7 +792,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| FLUX.2-flex | 1 | GA | 2027-01-20 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/flux.2-flex/"
   },
   {
@@ -744,7 +804,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| FLUX.2-pro | 1 | GA | 2027-01-20 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/flux.2-pro/"
   },
   {
@@ -756,7 +816,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4o-mini-transcribe | 2025-03-20 | GA | 2027-01-20 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o-mini-transcribe/"
   },
   {
@@ -768,8 +828,20 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4o-mini-tts | 2025-03-20 | Preview | 2027-01-20 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o-mini-tts/"
+  },
+  {
+   "shutdown": "2027-01-20",
+   "id": "gpt-realtime-2",
+   "provider": "Microsoft Azure / Foundry",
+   "platform": "Azure / Microsoft Foundry",
+   "version": "",
+   "replacement": "gpt-realtime-2.1",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "| gpt-realtime-2 | 2026-05-06 | Preview | 2027-01-20 | gpt-realtime-2.1 |",
+   "checked": "2026-12-07",
+   "page": "https://referencesource.org/models/gpt-realtime-2/"
   },
   {
    "shutdown": "2027-01-20",
@@ -960,7 +1032,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-Embed-V5-Fast | 1 | Preview | 2027-01-23 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-embed-v5-fast/"
   },
   {
@@ -972,7 +1044,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-Embed-V5-Pro | 1 | Preview | 2027-01-23 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-embed-v5-pro/"
   },
   {
@@ -984,7 +1056,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Kimi-K2.5 | 1 | Preview | 2027-01-26 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/kimi-k2.5/"
   },
   {
@@ -996,7 +1068,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| model-router | 2025-05-19 | Preview | 2027-01-27 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/model-router/"
   },
   {
@@ -1008,7 +1080,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| model-router | 2025-08-07 | Preview | 2027-01-27 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/model-router/"
   },
   {
@@ -1056,7 +1128,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-opus-4-6 | 1 | GA | 2027-02-02 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-opus-4-6/"
   },
   {
@@ -1068,7 +1140,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-chat-latest | 2026-10-07 | Preview | 2027-02-02 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-chat-latest/"
   },
   {
@@ -1080,7 +1152,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Llama-3.3-70B-Instruct | — | GA | 2027-02-03 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/llama-3.3-70b-instruct/"
   },
   {
@@ -1092,7 +1164,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Llama-4-Maverick-17B-128E-Instruct-FP8 | — | GA | 2027-02-03 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/llama-4-maverick-17b-128e-instruct-fp8/"
   },
   {
@@ -1104,7 +1176,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Llama-4-Scout-17B-16E-Instruct | — | GA | 2027-02-03 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/llama-4-scout-17b-16e-instruct/"
   },
   {
@@ -1116,7 +1188,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-4 | 1 | GA | 2027-02-03 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-4/"
   },
   {
@@ -1128,7 +1200,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-code-fast-1 | 1 | GA | 2027-02-03 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-code-fast-1/"
   },
   {
@@ -1140,7 +1212,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Microsoft-Decision-1 | 1 | Preview | 2027-02-04 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/microsoft-decision-1/"
   },
   {
@@ -1152,7 +1224,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5 | 2025-08-07 | GA | 2027-02-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5/"
   },
   {
@@ -1164,7 +1236,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5-nano | 2025-08-07 | GA | 2027-02-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5-nano/"
   },
   {
@@ -1176,7 +1248,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-sonnet-4-6 | 1 | GA | 2027-02-10 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-sonnet-4-6/"
   },
   {
@@ -1212,7 +1284,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-rerank-v5-fast | 1 | Preview | 2027-02-12 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-rerank-v5-fast/"
   },
   {
@@ -1224,7 +1296,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-rerank-v5-pro | 1 | Preview | 2027-02-12 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-rerank-v5-pro/"
   },
   {
@@ -1236,7 +1308,7 @@
    "replacement": "mistral-large-4-latest",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Codestral-2501 | 2 | GA | 2027-02-15 | mistral-large-4-latest |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/codestral-2501/"
   },
   {
@@ -1248,7 +1320,7 @@
    "replacement": "Cohere-embed-v5-fast, Cohere-embed-v5-pro",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-embed-v3-english | 1 | GA | 2027-02-15 | Cohere-embed-v5-fast, Cohere-embed-v5-pro |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-embed-v3-english/"
   },
   {
@@ -1260,7 +1332,7 @@
    "replacement": "Cohere-embed-v5-fast, Cohere-embed-v5-pro",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-embed-v3-multilingual | 1 | GA | 2027-02-15 | Cohere-embed-v5-fast, Cohere-embed-v5-pro |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-embed-v3-multilingual/"
   },
   {
@@ -1272,7 +1344,7 @@
    "replacement": "coherelabs-command-a-plus-05-2026-fp8, coherelabs-command-a-plus-05-2026-bf16, coherelabs-command-a-plus-05-2026-w4a4",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| cohere-command-a | 1 | GA | 2027-02-15 | coherelabs-command-a-plus-05-2026-fp8^1^, coherelabs-command-a-plus-05-2026-bf16^1^, coherelabs-command-a-plus-05-2026-w4a4^1^ |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-command-a/"
   },
   {
@@ -1284,7 +1356,7 @@
    "replacement": "mistral-ocr-4-0",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| mistral-document-ai-2512 | 1 | GA | 2027-02-15 | mistral-ocr-4-0 |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mistral-document-ai-2512/"
   },
   {
@@ -1296,7 +1368,7 @@
    "replacement": "mistralai-mistral-small-4-119b-2603",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| mistral-small-2503 | 1 | Deprecated | 2027-02-15 | mistralai-mistral-small-4-119b-2603 |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mistral-small-2503/"
   },
   {
@@ -1308,7 +1380,7 @@
    "replacement": "claude-haiku-5-5",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-haiku-4-5 | 1 | GA | 2027-02-22 | claude-haiku-5-5 |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-haiku-4-5/"
   },
   {
@@ -1320,7 +1392,7 @@
    "replacement": "claude-opus-5-5",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-opus-4-5 | 1 | GA | 2027-02-22 | claude-opus-5-5 |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-opus-4-5/"
   },
   {
@@ -1332,7 +1404,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4o-transcribe | 2025-03-20 | GA | 2027-02-26 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o-transcribe/"
   },
   {
@@ -1404,7 +1476,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| MAI-Thinking-1 | 2026-06-01 | Preview | 2027-03-02 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mai-thinking-1/"
   },
   {
@@ -1416,7 +1488,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-audio | 2025-08-28 | GA | 2027-03-02 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-audio/"
   },
   {
@@ -1428,7 +1500,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-realtime | 2025-08-28 | GA | 2027-03-02 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-realtime/"
   },
   {
@@ -1440,7 +1512,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| DeepSeek-V4.1-Flash-1017 | 2026-10-17 | Preview | 2027-03-06 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/deepseek-v4.1-flash-1017/"
   },
   {
@@ -1488,7 +1560,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5-codex | 2025-09-15 | GA | 2027-03-17 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5-codex/"
   },
   {
@@ -1893,10 +1965,10 @@
    "provider": "Google (Gemini Developer API)",
    "platform": "Gemini Developer API (ai.google.dev)",
    "version": "",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "source": "https://aistudio.google.com/docs/deprecations",
-   "quote": "* `gemini-2.5-flash-native-audio-preview-12-2025` * December 12, 2025 * March 31, 2027 * `gemini-3.8-live`",
-   "checked": "2026-11-30",
+   "quote": "* `gemini-2.5-flash-native-audio-preview-12-2025` * December 12, 2025 * March 31, 2027 * `gemini-4-live`",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gemini-2.5-flash-native-audio-preview-12-2025/"
   },
   {
@@ -2016,7 +2088,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-mythos-preview (gated research preview) | — | Preview | 2027-04-02 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-mythos-preview-gated-research-preview/"
   },
   {
@@ -2028,7 +2100,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-opus-4-7 | 1 | GA | 2027-04-06 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-opus-4-7/"
   },
   {
@@ -2040,7 +2112,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-audio-mini | 2025-10-06 | GA | 2027-04-06 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-audio-mini/"
   },
   {
@@ -2052,7 +2124,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-realtime-mini | 2025-10-06 | GA | 2027-04-06 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-realtime-mini/"
   },
   {
@@ -2064,7 +2136,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-4-20-non-reasoning | 1 | Preview | 2027-04-06 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-4-20-non-reasoning/"
   },
   {
@@ -2076,7 +2148,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-4-20-reasoning | 1 | Preview | 2027-04-06 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-4-20-reasoning/"
   },
   {
@@ -2088,7 +2160,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5-pro | 2025-10-06 | GA | 2027-04-07 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5-pro/"
   },
   {
@@ -2100,7 +2172,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-image-1-mini | 2025-10-06 | GA | 2027-04-07 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-image-1-mini/"
   },
   {
@@ -2124,7 +2196,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4.1 | 2025-04-14 | Deprecated | 2027-04-14 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4.1/"
   },
   {
@@ -2135,8 +2207,8 @@
    "version": "",
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-4.1-mini | 2025-04-14 | Deprecated | 2027-04-14 | — |",
-   "checked": "2026-12-03",
+   "quote": "| gpt-4.1-mini | 2025-04-14 | Deprecated | 2027-04-14^3^ | — |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4.1-mini/"
   },
   {
@@ -2148,7 +2220,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4.1-nano | 2025-04-14 | Deprecated | 2027-04-14 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4.1-nano/"
   },
   {
@@ -2159,8 +2231,8 @@
    "version": "2024-08-06",
    "replacement": "gpt-5.1",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-4o | 2024-08-06 | Deprecated | 2027-04-14 | gpt-5.1 |",
-   "checked": "2026-12-03",
+   "quote": "| gpt-4o | 2024-08-06 | Deprecated | 2027-04-14^3^ | gpt-5.1 |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o/"
   },
   {
@@ -2171,8 +2243,8 @@
    "version": "2024-11-20",
    "replacement": "gpt-5.1",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-4o | 2024-11-20 | Legacy | 2027-04-14 | gpt-5.1 |",
-   "checked": "2026-12-03",
+   "quote": "| gpt-4o | 2024-11-20 | Legacy | 2027-04-14^3^ | gpt-5.1 |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o/"
   },
   {
@@ -2183,8 +2255,8 @@
    "version": "",
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-4o-mini | 2024-07-18 | Deprecated | 2027-04-14 | — |",
-   "checked": "2026-12-03",
+   "quote": "| gpt-4o-mini | 2024-07-18 | Deprecated | 2027-04-14^3^ | — |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o-mini/"
   },
   {
@@ -2196,7 +2268,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4o-transcribe-diarize | 2025-10-15 | GA | 2027-04-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o-transcribe-diarize/"
   },
   {
@@ -2208,7 +2280,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Kimi-K2.6 | 2026-04-20 | Preview | 2027-04-16 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/kimi-k2.6/"
   },
   {
@@ -2220,7 +2292,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Kimi-K2.7-Code | 2026-06-12 | Preview | 2027-04-16 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/kimi-k2.7-code/"
   },
   {
@@ -2231,8 +2303,8 @@
    "version": "",
    "replacement": "Mistral Large 4",
    "source": "https://docs.mistral.ai/getting-started/models/models_overview/",
-   "quote": "Mistral Large 3 ↗ | 25.12 | mistral-large-2512 | 10/31/2026 4/30/2027 | Mistral Large 4 |",
-   "checked": "2026-11-17",
+   "quote": "Mistral Large 3 | 25.12 | mistral-large-2512 | Oct 31, 2026 | Apr 30, 2027 | Mistral Large 4 |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mistral-large-2512/"
   },
   {
@@ -2243,8 +2315,8 @@
    "version": "",
    "replacement": "Mistral Large 4",
    "source": "https://docs.mistral.ai/getting-started/models/models_overview/",
-   "quote": "Mistral Medium 3.5 ↗ | 26.04 | mistral-medium-3-5 | 10/31/2026 4/30/2027 | Mistral Large 4 |",
-   "checked": "2026-11-17",
+   "quote": "Mistral Medium 3.5 | 26.04 | mistral-medium-3-5 mistral-medium-latest | Oct 31, 2026 | Apr 30, 2027 | Mistral Large 4 |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mistral-medium-3-5/"
   },
   {
@@ -2255,8 +2327,8 @@
    "version": "",
    "replacement": "Voxtral Mini Transcribe 3",
    "source": "https://docs.mistral.ai/getting-started/models/models_overview/",
-   "quote": "Voxtral Mini Transcribe 2 ↗ | 26.02 | voxtral-mini-2602 | 10/31/2026 4/30/2027 | Voxtral Mini Transcribe 3 |",
-   "checked": "2026-11-17",
+   "quote": "Voxtral Mini Transcribe 2 | 26.02 | voxtral-mini-2602 voxtral-mini-latest | Oct 31, 2026 | Apr 30, 2027 | Voxtral Mini Transcribe 3 |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/voxtral-mini-2602/"
   },
   {
@@ -2267,8 +2339,8 @@
    "version": "",
    "replacement": "Voxtral Mini Transcribe Realtime 3",
    "source": "https://docs.mistral.ai/getting-started/models/models_overview/",
-   "quote": "Voxtral Mini Transcribe Realtime ↗ | 26.02 | voxtral-mini-transcribe-realtime-2602 | 10/31/2026 4/30/2027 | Voxtral Mini Transcribe Realtime 3 |",
-   "checked": "2026-11-17",
+   "quote": "Voxtral Mini Transcribe Realtime | 26.02 | voxtral-mini-transcribe-realtime-2602 voxtral-mini-realtime-latest | Oct 31, 2026 | Apr 30, 2027 | Voxtral Mini Transcribe Realtime 3 |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/voxtral-mini-transcribe-realtime-2602/"
   },
   {
@@ -2277,10 +2349,10 @@
    "provider": "Mistral AI",
    "platform": "",
    "version": "",
-   "replacement": "Voxtral TTS 3",
+   "replacement": "Voxtral Mini TTS 3",
    "source": "https://docs.mistral.ai/getting-started/models/models_overview/",
-   "quote": "Voxtral TTS ↗ | 26.03 | voxtral-mini-tts-2603 | 10/31/2026 4/30/2027 | Voxtral TTS 3 |",
-   "checked": "2026-11-17",
+   "quote": "Voxtral TTS | 26.03 | voxtral-mini-tts-2603 | Oct 31, 2026 | Apr 30, 2027 | Voxtral Mini TTS 3 |",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/voxtral-mini-tts-2603/"
   },
   {
@@ -2292,7 +2364,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| MAI-Image-2.6 | 2026-07-31 | GA | 2027-05-01 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mai-image-2.6/"
   },
   {
@@ -2304,7 +2376,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| MAI-Image-2.6-Flash | 2026-07-31 | GA | 2027-05-01 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mai-image-2.6-flash/"
   },
   {
@@ -2328,7 +2400,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-4.3 | 1 | Preview | 2027-05-12 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-4.3/"
   },
   {
@@ -2340,7 +2412,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.1-codex | 2025-11-13 | GA | 2027-05-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.1-codex/"
   },
   {
@@ -2352,7 +2424,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.1-codex-mini | 2025-11-13 | GA | 2027-05-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.1-codex-mini/"
   },
   {
@@ -2364,7 +2436,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.1-codex-max | 2025-12-04 | GA | 2027-05-18 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.1-codex-max/"
   },
   {
@@ -2376,7 +2448,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-4-1-fast-non-reasoning | 1 | GA | 2027-05-19 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-4-1-fast-non-reasoning/"
   },
   {
@@ -2388,7 +2460,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-4-1-fast-reasoning | 1 | GA | 2027-05-19 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-4-1-fast-reasoning/"
   },
   {
@@ -2400,7 +2472,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| model-router | 2025-11-18 | GA | 2027-05-20 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/model-router/"
   },
   {
@@ -2424,7 +2496,7 @@
    "replacement": "Coher-embed-v5-fast, Cohere-embed-v5-pro",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| embed-v-4-0 | 1 | GA | 2027-06-01 | Coher-embed-v5-fast, Cohere-embed-v5-pro |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/embed-v-4-0/"
   },
   {
@@ -2460,7 +2532,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.2 | 2025-12-11 | GA | 2027-06-08 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.2/"
   },
   {
@@ -2472,7 +2544,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4o-mini-transcribe | 2025-12-15 | GA | 2027-06-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o-mini-transcribe/"
   },
   {
@@ -2484,7 +2556,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-4o-mini-tts | 2025-12-15 | GA | 2027-06-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-4o-mini-tts/"
   },
   {
@@ -2496,7 +2568,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-audio-mini | 2025-12-15 | GA | 2027-06-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-audio-mini/"
   },
   {
@@ -2508,7 +2580,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-realtime-mini | 2025-12-15 | GA | 2027-06-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-realtime-mini/"
   },
   {
@@ -2520,7 +2592,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-image-1.5 | 2025-12-16 | GA | 2027-06-16 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-image-1.5/"
   },
   {
@@ -2532,7 +2604,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-sonnet-5 | 2 | GA | 2027-06-30 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-sonnet-5/"
   },
   {
@@ -2544,7 +2616,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-opus-5 | 2 | GA | 2027-07-08 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-opus-5/"
   },
   {
@@ -2556,7 +2628,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5-mini | 2025-08-07 | GA | 2027-07-13 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5-mini/"
   },
   {
@@ -2568,7 +2640,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.1 | 2025-11-13 | GA | 2027-07-13 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.1/"
   },
   {
@@ -2580,7 +2652,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.2-codex | 2026-01-14 | GA | 2027-07-13 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.2-codex/"
   },
   {
@@ -2592,7 +2664,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-realtime-2.1 | 2026-07-07 | GA | 2027-07-31 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-realtime-2.1/"
   },
   {
@@ -2604,7 +2676,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-realtime-2.1-mini | 2026-07-07 | GA | 2027-07-31 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-realtime-2.1-mini/"
   },
   {
@@ -2616,7 +2688,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.3-codex | 2026-02-24 | GA | 2027-08-24 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.3-codex/"
   },
   {
@@ -2628,7 +2700,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-audio-1.5 | 2026-02-23 | GA | 2027-08-24 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-audio-1.5/"
   },
   {
@@ -2640,7 +2712,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-realtime-1.5 | 2026-02-23 | GA | 2027-08-24 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-realtime-1.5/"
   },
   {
@@ -2652,7 +2724,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-4.6 | 1 | Preview | 2027-08-24 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-4.6/"
   },
   {
@@ -2664,7 +2736,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-opus-4-8 | 2 | GA | 2027-09-01 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-opus-4-8/"
   },
   {
@@ -2676,7 +2748,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.4 | 2026-03-05 | GA | 2027-09-02 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.4/"
   },
   {
@@ -2688,7 +2760,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.4-pro | 2026-03-05 | GA | 2027-09-07 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.4-pro/"
   },
   {
@@ -2700,7 +2772,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-image-2.5-flare | 2026-09-09 | GA | 2027-09-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-image-2.5-flare/"
   },
   {
@@ -2712,7 +2784,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-image-2.5-sunburst | 2026-09-09 | GA | 2027-09-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-image-2.5-sunburst/"
   },
   {
@@ -2724,7 +2796,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-live-1 | 2026-09-10 | GA | 2027-09-10 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-live-1/"
   },
   {
@@ -2736,7 +2808,7 @@
    "replacement": "Cohere-rerank-v5-fast",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-rerank-v4.0-fast | 1 | GA | 2027-09-14 | Cohere-rerank-v5-fast |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-rerank-v4.0-fast/"
   },
   {
@@ -2748,7 +2820,7 @@
    "replacement": "Cohere-rerank-v5-pro",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Cohere-rerank-v4.0-pro | 1 | GA | 2027-09-14 | Cohere-rerank-v5-pro |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/cohere-rerank-v4.0-pro/"
   },
   {
@@ -2760,7 +2832,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-oss-120b | 1 | GA | 2027-09-15 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-oss-120b/"
   },
   {
@@ -2772,7 +2844,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.4-mini | 2026-03-17 | GA | 2027-09-21 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.4-mini/"
   },
   {
@@ -2784,7 +2856,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.4-nano | 2026-03-17 | GA | 2027-09-21 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.4-nano/"
   },
   {
@@ -2796,7 +2868,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| mistral-medium-3-5 | 1 | Preview | 2027-10-01 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mistral-medium-3-5/"
   },
   {
@@ -2808,7 +2880,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| mistral-ocr-4-0 | 1 | GA | 2027-10-01 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/mistral-ocr-4-0/"
   },
   {
@@ -2820,7 +2892,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| grok-4.7 | 1 | GA | 2027-10-05 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/grok-4.7/"
   },
   {
@@ -2832,7 +2904,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-image-2 | 2026-04-21 | GA | 2027-10-21 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-image-2/"
   },
   {
@@ -2844,7 +2916,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.5 | 2026-04-24 | GA | 2027-10-26 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.5/"
   },
   {
@@ -2856,7 +2928,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-6.1-terra | 2026-10-26 | GA | 2027-10-26 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-6.1-terra/"
   },
   {
@@ -2868,7 +2940,7 @@
    "replacement": "DeepSeek-V4-Pro",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| DeepSeek-V3.2-Speciale | 1 | GA | 2027-11-01 | DeepSeek-V4-Pro |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/deepseek-v3.2-speciale/"
   },
   {
@@ -2880,7 +2952,7 @@
    "replacement": "DeepSeek-V4.1-Flash",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| DeepSeek-V3.2 | 1 | GA | 2027-11-02 | DeepSeek-V4.1-Flash |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/deepseek-v3.2/"
   },
   {
@@ -2892,7 +2964,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| Kimi-K3.1-Pro | 2026-11-04 | GA | 2027-11-04 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/kimi-k3.1-pro/"
   },
   {
@@ -2904,7 +2976,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-realtime-translate | 2026-05-06 | GA | 2027-11-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-realtime-translate/"
   },
   {
@@ -2916,7 +2988,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-realtime-whisper | 2026-05-06 | GA | 2027-11-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-realtime-whisper/"
   },
   {
@@ -2928,7 +3000,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-fable-5 | 1 | Preview | 2027-12-07 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-fable-5/"
   },
   {
@@ -2940,7 +3012,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-fable-5-1 | 1 | Preview | 2027-12-07 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-fable-5-1/"
   },
   {
@@ -2952,7 +3024,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| claude-mythos-5-1 | 1 | Preview | 2027-12-07 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/claude-mythos-5-1/"
   },
   {
@@ -2964,7 +3036,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.6-luna | 2026-07-09 | GA | 2028-01-11 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.6-luna/"
   },
   {
@@ -2976,7 +3048,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.6-sol | 2026-07-09 | GA | 2028-01-11 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.6-sol/"
   },
   {
@@ -2988,7 +3060,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-5.6-terra | 2026-07-09 | GA | 2028-01-11 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-5.6-terra/"
   },
   {
@@ -3000,7 +3072,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-6-astra | 2026-09-03 | GA | 2028-01-11 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-6-astra/"
   },
   {
@@ -3012,7 +3084,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-live-transcribe | 2026-07-28 | GA | 2028-02-01 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-live-transcribe/"
   },
   {
@@ -3024,7 +3096,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-transcribe | 2026-07-28 | GA | 2028-02-01 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-transcribe/"
   },
   {
@@ -3036,7 +3108,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| text-embedding-3-large | 1 | GA | 2028-02-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/text-embedding-3-large/"
   },
   {
@@ -3048,7 +3120,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| text-embedding-3-small | 1 | GA | 2028-02-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/text-embedding-3-small/"
   },
   {
@@ -3060,7 +3132,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| text-embedding-ada-002 | 1 | GA | 2028-02-09 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/text-embedding-ada-002/"
   },
   {
@@ -3072,7 +3144,7 @@
    "replacement": "DeepSeek-V4-Flash-0731",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| DeepSeek-V4-Flash | 2026-04-23 | GA | 2028-02-22 | DeepSeek-V4-Flash-0731 |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/deepseek-v4-flash/"
   },
   {
@@ -3084,7 +3156,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| DeepSeek-V4-Pro | 2026-04-23 | GA | 2028-02-22 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/deepseek-v4-pro/"
   },
   {
@@ -3096,7 +3168,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-6-luna | 2026-09-22 | GA | 2028-03-11 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-6-luna/"
   },
   {
@@ -3108,7 +3180,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-6-sol | 2026-09-22 | GA | 2028-03-11 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-6-sol/"
   },
   {
@@ -3120,7 +3192,7 @@
    "replacement": "",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "quote": "| gpt-6.1-sol | 2026-09-29 | GA | 2028-03-11 | — |",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "page": "https://referencesource.org/models/gpt-6.1-sol/"
   },
   {
