@@ -139,6 +139,7 @@
 }
 ],
 "told": [
+"claude-opus-4-1-20250805\u0001anthropic.claude-opus-4-1-20250805-v1:0\u0001AWS Bedrock\u0001AWS Bedrock\u0001\u00022027-01-08\u000230",
 "codestral-2508\u0001codestral-2508\u0001Mistral AI\u0001\u0001\u00022026-12-31\u000230",
 "cohere-parse-v5\u0001Cohere-parse-v5\u0001Microsoft Azure / Foundry\u0001Azure / Microsoft Foundry\u0001\u00022026-12-15\u000230",
 "cohere-parse-v5\u0001Cohere-parse-v5\u0001Microsoft Azure / Foundry\u0001Azure / Microsoft Foundry\u0001\u00022026-12-15\u00027",
