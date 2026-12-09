@@ -23,20 +23,19 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 <!-- upcoming:start -->
 
-**As of 9 Dec 2026: 266 dated shutdowns still ahead across 10 providers; 40 in the next 30 days, 126 in the next 90.**
+**As of 9 Dec 2026: 260 dated shutdowns still ahead across 9 providers; 34 in the next 30 days, 120 in the next 90.**
 
 ### One provider only
 
 | Provider | Dated shutdowns ahead | Subscribe |
 |---|---|---|
-| Microsoft Azure / Foundry | 138 | [issue #7](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/7) |
+| Microsoft Azure / Foundry | 136 | [issue #7](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/7) |
 | OpenAI | 59 | [issue #9](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/9) |
 | AWS Bedrock | 37 | [issue #1](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/1) |
 | Google (Vertex AI) | 8 | [issue #5](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/5) |
 | Google (Gemini Developer API) | 7 | [issue #4](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/4) |
 | Mistral AI | 6 | [issue #8](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/8) |
 | IBM watsonx.ai | 5 | [issue #6](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/6) |
-| Together AI | 4 | [issue #10](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/10) |
 | Anthropic | 1 | [issue #2](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/2) |
 | Google (Agent Platform — partner models) | 1 | [issue #3](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/3) |
 
@@ -44,12 +43,6 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 | Shuts down | In | Model | Where | Replacement named | Provider's page |
 |---|---|---|---|---|---|
-| 2026-12-09 | 0 d | [`Ministral-3B`](https://referencesource.org/models/ministral-3b/) | Microsoft Azure / Foundry | `ministral-ministral-4b-instruct` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
-| 2026-12-09 | 0 d | [`mistral-medium-2505`](https://referencesource.org/models/mistral-medium-2505/) | Microsoft Azure / Foundry | `mistral-medium-3-5` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
-| 2026-12-09 | 0 d | [`deepseek-ai/DeepSeek-V4-Pro-0813`](https://referencesource.org/models/deepseek-v4-pro-0813/) | Together AI serverless inference | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | [source](https://docs.together.ai/docs/deprecations.md) |
-| 2026-12-09 | 0 d | [`openai/gpt-oss-120b`](https://referencesource.org/models/gpt-oss-120b/) | Together AI serverless inference | `zai-org/GLM-5.3-Flash` | [source](https://docs.together.ai/docs/deprecations.md) |
-| 2026-12-09 | 0 d | [`thinkingmachines/Inkling`](https://referencesource.org/models/inkling/) | Together AI serverless inference | `thinkingmachines/Inkling-2-Small` | [source](https://docs.together.ai/docs/deprecations.md) |
-| 2026-12-09 | 0 d | [`together/Tev1-4B-experimental`](https://referencesource.org/models/tev1-4b-experimental/) | Together AI serverless inference |  | [source](https://docs.together.ai/docs/deprecations.md) |
 | 2026-12-11 | 2 d | [`gpt-5-2025-08-07`](https://referencesource.org/models/gpt-5/) | OpenAI | `gpt-6.2-sol` | [source](https://platform.openai.com/docs/deprecations) |
 | 2026-12-11 | 2 d | [`gpt-5-2025-08-07`](https://referencesource.org/models/gpt-5-2025-08-07/) | OpenAI | `gpt-6.2-sol` | [source](https://platform.openai.com/docs/deprecations) |
 | 2026-12-11 | 2 d | [`gpt-5-mini-2025-08-07`](https://referencesource.org/models/gpt-5-mini/) | OpenAI | `gpt-6.1-terra` | [source](https://platform.openai.com/docs/deprecations) |
