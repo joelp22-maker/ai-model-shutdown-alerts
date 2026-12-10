@@ -172,42 +172,6 @@
    "page": "https://referencesource.org/models/deepseek-v4-pro-0813/"
   },
   {
-   "shutdown": "2026-12-15",
-   "id": "tts",
-   "provider": "Microsoft Azure / Foundry",
-   "platform": "Azure / Microsoft Foundry",
-   "version": "",
-   "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| tts | 001 | Preview | 2026-12-15 | — |",
-   "checked": "2026-12-09",
-   "page": "https://referencesource.org/models/tts/"
-  },
-  {
-   "shutdown": "2026-12-15",
-   "id": "tts-hd",
-   "provider": "Microsoft Azure / Foundry",
-   "platform": "Azure / Microsoft Foundry",
-   "version": "",
-   "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| tts-hd | 001 | GA | 2026-12-15 | — |",
-   "checked": "2026-12-09",
-   "page": "https://referencesource.org/models/tts-hd/"
-  },
-  {
-   "shutdown": "2026-12-15",
-   "id": "whisper",
-   "provider": "Microsoft Azure / Foundry",
-   "platform": "Azure / Microsoft Foundry",
-   "version": "",
-   "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| whisper | 001 | GA | 2026-12-15 | — |",
-   "checked": "2026-12-09",
-   "page": "https://referencesource.org/models/whisper/"
-  },
-  {
    "shutdown": "2026-12-18",
    "id": "gemini-2.5-flash-preview-tts",
    "provider": "Google (Gemini Developer API)",
@@ -761,6 +725,30 @@
   },
   {
    "shutdown": "2027-01-20",
+   "id": "tts",
+   "provider": "Microsoft Azure / Foundry",
+   "platform": "Azure / Microsoft Foundry",
+   "version": "",
+   "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "| tts | 001 | Preview | 2027-01-20 | Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^ |",
+   "checked": "2026-12-10",
+   "page": "https://referencesource.org/models/tts/"
+  },
+  {
+   "shutdown": "2027-01-20",
+   "id": "tts-hd",
+   "provider": "Microsoft Azure / Foundry",
+   "platform": "Azure / Microsoft Foundry",
+   "version": "",
+   "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "| tts-hd | 001 | GA | 2027-01-20 | Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^ |",
+   "checked": "2026-12-10",
+   "page": "https://referencesource.org/models/tts-hd/"
+  },
+  {
+   "shutdown": "2027-01-20",
    "id": "gpt-4o-audio",
    "provider": "OpenAI",
    "platform": "",
@@ -1274,6 +1262,18 @@
    "quote": "| gpt-4o-transcribe | 2025-03-20 | GA | 2027-02-26 | — |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-4o-transcribe/"
+  },
+  {
+   "shutdown": "2027-02-26",
+   "id": "whisper",
+   "provider": "Microsoft Azure / Foundry",
+   "platform": "Azure / Microsoft Foundry",
+   "version": "",
+   "replacement": "Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5; Translation: gpt-realtime-translate or Azure LLM Speech",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "| whisper | 001 | GA | 2027-02-26 | Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^ Translation: gpt-realtime-translate or Azure LLM Speech^5^ |",
+   "checked": "2026-12-10",
+   "page": "https://referencesource.org/models/whisper/"
   },
   {
    "shutdown": "2027-02-26",

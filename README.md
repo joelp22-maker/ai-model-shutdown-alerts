@@ -23,7 +23,7 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 <!-- upcoming:start -->
 
-**As of 10 Dec 2026: 262 dated shutdowns still ahead across 10 providers; 33 in the next 30 days, 118 in the next 90.**
+**As of 10 Dec 2026: 262 dated shutdowns still ahead across 10 providers; 30 in the next 30 days, 118 in the next 90.**
 
 ### One provider only
 
@@ -58,9 +58,6 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | 2026-12-11 | 1 d | [`o3-pro-2025-06-10`](https://referencesource.org/models/o3-pro-2025-06-10/) | OpenAI | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://platform.openai.com/docs/deprecations) |
 | 2026-12-13 | 3 d | [`gemini-live-2.5-flash-native-audio`](https://referencesource.org/models/gemini-live-2.5-flash-native-audio/) | Google (Vertex AI) | `gemini-3.8-live` | [source](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versioning) |
 | 2026-12-15 | 5 d | [`DeepSeek-V4-Pro-0813`](https://referencesource.org/models/deepseek-v4-pro-0813/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
-| 2026-12-15 | 5 d | [`tts`](https://referencesource.org/models/tts/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
-| 2026-12-15 | 5 d | [`tts-hd`](https://referencesource.org/models/tts-hd/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
-| 2026-12-15 | 5 d | [`whisper`](https://referencesource.org/models/whisper/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2026-12-18 | 8 d | [`gemini-2.5-flash-preview-tts`](https://referencesource.org/models/gemini-2.5-flash-preview-tts/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
 | 2026-12-18 | 8 d | [`gemini-2.5-pro-preview-tts`](https://referencesource.org/models/gemini-2.5-pro-preview-tts/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
 | 2026-12-18 | 8 d | [`gemini-3.1-flash-tts-preview`](https://referencesource.org/models/gemini-3.1-flash-tts-preview/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
@@ -107,6 +104,8 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | 2027-01-20 | 41 d | [`gpt-4o-mini-transcribe`](https://referencesource.org/models/gpt-4o-mini-transcribe/) | Microsoft Azure / Foundry, version 2025-03-20 |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-01-20 | 41 d | [`gpt-4o-mini-tts`](https://referencesource.org/models/gpt-4o-mini-tts/) | Microsoft Azure / Foundry, version 2025-03-20 |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-01-20 | 41 d | [`gpt-realtime-2`](https://referencesource.org/models/gpt-realtime-2/) | Microsoft Azure / Foundry | `gpt-realtime-2.1` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
+| 2027-01-20 | 41 d | [`tts`](https://referencesource.org/models/tts/) | Microsoft Azure / Foundry | `Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
+| 2027-01-20 | 41 d | [`tts-hd`](https://referencesource.org/models/tts-hd/) | Microsoft Azure / Foundry | `Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-01-20 | 41 d | [`gpt-4o-audio`](https://referencesource.org/models/gpt-4o-audio/) | OpenAI | `gpt-audio-1.5` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-20 | 41 d | [`gpt-4o-mini-audio`](https://referencesource.org/models/gpt-4o-mini-audio/) | OpenAI | `gpt-audio-1.5` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-20 | 41 d | [`gpt-4o-mini-realtime`](https://referencesource.org/models/gpt-4o-mini-realtime/) | OpenAI | `gpt-realtime-2.1-mini` | [source](https://developers.openai.com/api/docs/deprecations.md) |
@@ -150,6 +149,7 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | 2027-02-22 | 74 d | [`claude-haiku-4-5`](https://referencesource.org/models/claude-haiku-4-5/) | Microsoft Azure / Foundry | `claude-haiku-5-5` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-02-22 | 74 d | [`claude-opus-4-5`](https://referencesource.org/models/claude-opus-4-5/) | Microsoft Azure / Foundry, Microsoft Foundry — version 1, hosted on Anthropic infrastructure | `claude-opus-5-5` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-02-26 | 78 d | [`gpt-4o-transcribe`](https://referencesource.org/models/gpt-4o-transcribe/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
+| 2027-02-26 | 78 d | [`whisper`](https://referencesource.org/models/whisper/) | Microsoft Azure / Foundry | `Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5; Translation: gpt-realtime-translate or Azure LLM Speech` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-02-26 | 78 d | [`gpt-4o-mini-transcribe`](https://referencesource.org/models/gpt-4o-mini-transcribe/) | OpenAI | `gpt-live-transcribe or gpt-transcribe` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-02-26 | 78 d | [`gpt-4o-mini-transcribe`](https://referencesource.org/models/gpt-4o-mini-transcribe-2025-12-15/) | OpenAI | `gpt-live-transcribe or gpt-transcribe` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-02-26 | 78 d | [`gpt-4o-transcribe`](https://referencesource.org/models/gpt-4o-transcribe/) | OpenAI | `gpt-live-transcribe or gpt-transcribe` | [source](https://developers.openai.com/api/docs/deprecations.md) |
