@@ -1,20 +1,8 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "about": "https://referencesource.org/models/",
  "note": "Dated shutdowns still ahead. Each row is one provider's own statement; quote is the passage on source that says so.",
  "shutdowns": [
-  {
-   "shutdown": "2026-12-13",
-   "id": "gemini-live-2.5-flash-native-audio",
-   "provider": "Google (Vertex AI)",
-   "platform": "",
-   "version": "",
-   "replacement": "gemini-3.8-live",
-   "source": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versioning",
-   "quote": "gemini-live-2.5-flash-native-audio | December 12, 2025 | December 13, 2026 | gemini-3.8-live |",
-   "checked": "2026-12-07",
-   "page": "https://referencesource.org/models/gemini-live-2.5-flash-native-audio/"
-  },
   {
    "shutdown": "2026-12-15",
    "id": "DeepSeek-V4-Pro-0813",
