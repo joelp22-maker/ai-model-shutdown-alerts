@@ -42,7 +42,23 @@
 "Together AI": 10
 },
 "last_release": "2026-12-14",
-"pending": [],
+"pending": [
+{
+"days_left": 1,
+"id": "lyria-realtime-exp",
+"model": "lyria-realtime-exp",
+"page": "https://referencesource.org/models/lyria-realtime-exp/",
+"platform": "Gemini Developer API (ai.google.dev)",
+"provider": "Google (Gemini Developer API)",
+"quote": "* `lyria-realtime-exp` * May 20, 2025 * December 15, 2026 * None (`lyria-realtime-exp` and the Live Music API `BidiGenerateMusic` endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see [`lyria-3.5`](/docs/models/lyria-3.5) and [`lyria-3-clip-preview`](/docs/models/lyria-3-clip-preview).)",
+"replacement": "",
+"shutdown": "2026-12-15",
+"source": "https://aistudio.google.com/docs/deprecations",
+"type": "new",
+"version": "",
+"was": ""
+}
+],
 "told": [
 "all-minilm-l6-v2\u0001sentence-transformers/all-minilm-l6-v2\u0001IBM watsonx.ai\u0001watsonx.ai embedding models (Dallas, Frankfurt, London, Tokyo data centers)\u0001\u00022027-01-12\u000230",
 "beam-1.0-501b-a23b\u0001reflection/Beam-1.0-501B-A23B\u0001Together AI\u0001Together AI serverless inference\u0001\u00022026-12-18\u000230",
@@ -67,6 +83,9 @@
 "gpt-4o-mini-tts-2025-12-15\u0001gpt-4o-mini-tts-2025-03-20\u0001OpenAI\u0001\u0001\u00022027-01-06\u000230",
 "gpt-4o-mini-tts-2025-12-15\u0001gpt-4o-mini-tts-2025-12-15\u0001OpenAI\u0001\u0001\u00022027-01-06\u000230",
 "gpt-chat-latest\u0001gpt-chat-latest\u0001Microsoft Azure / Foundry\u0001Azure / Microsoft Foundry\u00012026-08-06\u00022027-01-12\u000230",
+"lyria-realtime-exp\u0001lyria-realtime-exp\u0001Google (Gemini Developer API)\u0001Gemini Developer API (ai.google.dev)\u0001\u00022026-12-15\u000230",
+"lyria-realtime-exp\u0001lyria-realtime-exp\u0001Google (Gemini Developer API)\u0001Gemini Developer API (ai.google.dev)\u0001\u00022026-12-15\u00027",
+"lyria-realtime-exp\u0001lyria-realtime-exp\u0001Google (Gemini Developer API)\u0001Gemini Developer API (ai.google.dev)\u0001\u00022026-12-15\u00021",
 "mistral-large-2512\u0001mistralai/mistral-large-2512\u0001IBM watsonx.ai\u0001watsonx.ai multitenant deployment (Dallas data center)\u0001\u00022027-01-12\u000230",
 "mistral-medium-2505\u0001mistralai/mistral-medium-2505\u0001IBM watsonx.ai\u0001watsonx.ai multitenant deployment (Dallas, Frankfurt, Tokyo data centers)\u0001\u00022027-01-12\u000230",
 "slate-125m-english-rtrvr-v2\u0001ibm/slate-125m-english-rtrvr-v2\u0001IBM watsonx.ai\u0001watsonx.ai embedding models (Dallas, Frankfurt, London, Tokyo, Sydney, Toronto, AWS Mumbai, AWS GovCloud data centers)\u0001\u00022027-01-12\u000230",
@@ -888,7 +907,7 @@
 "lyria-3-clip-preview\u0001lyria-3-clip-preview\u0001Google (Gemini Developer API)\u0001Gemini Developer API (ai.google.dev)\u0001": "",
 "lyria-3-pro-preview\u0001lyria-3-pro-preview\u0001Google (Gemini Developer API)\u0001Gemini Developer API (ai.google.dev)\u0001": "",
 "lyria-3.5\u0001lyria-3.5\u0001Google (Gemini Developer API)\u0001Gemini Developer API (ai.google.dev)\u0001": "",
-"lyria-realtime-exp\u0001lyria-realtime-exp\u0001Google (Gemini Developer API)\u0001Gemini Developer API (ai.google.dev)\u0001": "",
+"lyria-realtime-exp\u0001lyria-realtime-exp\u0001Google (Gemini Developer API)\u0001Gemini Developer API (ai.google.dev)\u0001": "2026-12-15",
 "m2-bert-2k-retrieval-encoder-v1\u0001hazyresearch/M2-BERT-2k-Retrieval-Encoder-V1\u0001Together AI\u0001Together AI serverless inference\u0001": "2024-08-22",
 "m2-bert-80m-32k-retrieval\u0001togethercomputer/m2-bert-80M-32k-retrieval\u0001Together AI\u0001Together AI serverless inference\u0001": "2026-02-06",
 "maestro-reasoning\u0001arcee-ai/maestro-reasoning\u0001Together AI\u0001Together AI serverless inference\u0001": "2025-11-17",
