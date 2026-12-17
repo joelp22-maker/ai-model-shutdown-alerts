@@ -95,7 +95,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                                    | Oct 1, 2026  |",
+   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                           | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-tts/"
   },
@@ -107,7 +107,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                                    | Oct 1, 2026  |",
+   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                           | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-tts-2025-03-20/"
   },
@@ -119,7 +119,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                                    | Oct 1, 2026  |",
+   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                           | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-tts-2025-12-15/"
   },
@@ -131,7 +131,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                                    | Oct 1, 2026  |",
+   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                           | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-tts/"
   },
@@ -143,7 +143,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                                    | Oct 1, 2026  |",
+   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                           | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-tts-2025-03-20/"
   },
@@ -155,7 +155,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                                    | Oct 1, 2026  |",
+   "quote": "| **Jan 6, 2027**  | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`                                         | Deprecated | `gpt-realtime-2.1-mini`                           | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-tts-2025-12-15/"
   },
@@ -167,7 +167,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 6, 2027**  | `tts-1`                                                            | Deprecated | `gpt-realtime-2.1-mini`                                    | Oct 1, 2026  |",
+   "quote": "| **Jan 6, 2027**  | <a id=\"2026-10-01-text-to-speech-models\"></a>`tts-1`                                                            | Deprecated | `gpt-realtime-2.1-mini`                           | Oct 1, 2026  |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/tts-1/"
   },
@@ -179,7 +179,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 6, 2027**  | `tts-1-hd`                                                                                                            | Deprecated | `gpt-realtime-2.1-mini`                                    | Oct 1, 2026  |",
+   "quote": "| **Jan 6, 2027**  | `tts-1-hd`                                                                                                            | Deprecated | `gpt-realtime-2.1-mini`                           | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/tts-1-hd/"
   },
@@ -299,7 +299,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4.1`, `gpt-4.1-2025-04-14`                                                                                       | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4.1`, `gpt-4.1-2025-04-14`                                                                                       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4.1/"
   },
@@ -311,7 +311,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4.1`, `gpt-4.1-2025-04-14`                                                                                       | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4.1`, `gpt-4.1-2025-04-14`                                                                                       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4.1-2025-04-14/"
   },
@@ -323,7 +323,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4.1`, `gpt-4.1-2025-04-14`                                                                                       | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4.1`, `gpt-4.1-2025-04-14`                                                                                       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4.1/"
   },
@@ -335,7 +335,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4.1`, `gpt-4.1-2025-04-14`                                                                                       | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4.1`, `gpt-4.1-2025-04-14`                                                                                       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4.1-2025-04-14/"
   },
@@ -347,7 +347,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`                                                                             | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`                                                                             | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4.1-mini/"
   },
@@ -359,7 +359,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`                                                                             | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`                                                                             | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4.1-mini-2025-04-14/"
   },
@@ -371,7 +371,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`                                                                             | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`                                                                             | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4.1-mini/"
   },
@@ -383,7 +383,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`                                                                             | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`                                                                             | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4.1-mini-2025-04-14/"
   },
@@ -395,7 +395,43 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | GPT-4o (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`)        | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
+   "checked": "2026-12-09",
+   "page": "https://referencesource.org/models/gpt-4o/"
+  },
+  {
+   "shutdown": "2027-01-14",
+   "id": "gpt-4o",
+   "provider": "OpenAI",
+   "platform": "",
+   "version": "",
+   "replacement": "gpt-6-luna",
+   "source": "https://developers.openai.com/api/docs/deprecations.md",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
+   "checked": "2026-12-09",
+   "page": "https://referencesource.org/models/gpt-4o-2024-08-06/"
+  },
+  {
+   "shutdown": "2027-01-14",
+   "id": "gpt-4o",
+   "provider": "OpenAI",
+   "platform": "",
+   "version": "",
+   "replacement": "gpt-6-luna",
+   "source": "https://developers.openai.com/api/docs/deprecations.md",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
+   "checked": "2026-12-09",
+   "page": "https://referencesource.org/models/gpt-4o-2024-11-20/"
+  },
+  {
+   "shutdown": "2027-01-14",
+   "id": "gpt-4o-2024-08-06",
+   "provider": "OpenAI",
+   "platform": "",
+   "version": "",
+   "replacement": "gpt-6-luna",
+   "source": "https://developers.openai.com/api/docs/deprecations.md",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-4o/"
   },
@@ -407,7 +443,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | GPT-4o (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`)        | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-4o-2024-08-06/"
   },
@@ -419,7 +455,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | GPT-4o (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`)        | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-4o-2024-11-20/"
   },
@@ -431,7 +467,19 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | GPT-4o (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`)        | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
+   "checked": "2026-12-09",
+   "page": "https://referencesource.org/models/gpt-4o/"
+  },
+  {
+   "shutdown": "2027-01-14",
+   "id": "gpt-4o-2024-11-20",
+   "provider": "OpenAI",
+   "platform": "",
+   "version": "",
+   "replacement": "gpt-6-luna",
+   "source": "https://developers.openai.com/api/docs/deprecations.md",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-4o-2024-08-06/"
   },
@@ -443,7 +491,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | GPT-4o (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`)        | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | <a id=\"2026-10-14-gpt-4-series-model-deprecations\"></a>`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`       | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-4o-2024-11-20/"
   },
@@ -455,7 +503,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18`                                                                               | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18`                                                                               | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini/"
   },
@@ -467,7 +515,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18`                                                                               | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18`                                                                               | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-2024-07-18/"
   },
@@ -479,7 +527,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18`                                                                               | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18`                                                                               | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini/"
   },
@@ -491,7 +539,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 14, 2027** | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18`                                                                               | Deprecated | `gpt-6-luna`                                               | Oct 14, 2026 |",
+   "quote": "| **Jan 14, 2027** | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18`                                                                               | Deprecated | `gpt-6-luna`                                      | Oct 14, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-2024-07-18/"
   },
@@ -671,7 +719,7 @@
    "version": "",
    "replacement": "gpt-audio-1.5",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-4o-audio`                                                                                                        | Deprecated | `gpt-audio-1.5`                                            | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-4o-audio`                                                                                                        | Deprecated | `gpt-audio-1.5`                                   | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-audio/"
   },
@@ -683,7 +731,7 @@
    "version": "",
    "replacement": "gpt-audio-1.5",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-4o-mini-audio`                                                                                                   | Deprecated | `gpt-audio-1.5`                                            | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-4o-mini-audio`                                                                                                   | Deprecated | `gpt-audio-1.5`                                   | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-audio/"
   },
@@ -695,7 +743,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-4o-mini-realtime`                                                                                                | Deprecated | `gpt-realtime-2.1-mini`                                    | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-4o-mini-realtime`                                                                                                | Deprecated | `gpt-realtime-2.1-mini`                           | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-realtime/"
   },
@@ -707,7 +755,7 @@
    "version": "",
    "replacement": "gpt-4o-mini-transcribe-2025-12-15",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-4o-mini-transcribe-2025-03-20`                                                                                   | Deprecated | `gpt-4o-mini-transcribe-2025-12-15`                        | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-4o-mini-transcribe-2025-03-20`                                                                                   | Deprecated | `gpt-4o-mini-transcribe-2025-12-15`               | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-transcribe-2025-03-20/"
   },
@@ -719,7 +767,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-4o-realtime`                                                                                                     | Deprecated | `gpt-realtime-2.1`                                         | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-4o-realtime`                                                                                                     | Deprecated | `gpt-realtime-2.1`                                | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-realtime/"
   },
@@ -731,7 +779,7 @@
    "version": "",
    "replacement": "gpt-audio-1.5",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-audio`, `gpt-audio-2025-08-28`                                                                                   | Deprecated | `gpt-audio-1.5`                                            | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-audio`, `gpt-audio-2025-08-28`                                                                                   | Deprecated | `gpt-audio-1.5`                                   | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-audio/"
   },
@@ -743,7 +791,7 @@
    "version": "",
    "replacement": "gpt-audio-1.5",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-audio`, `gpt-audio-2025-08-28`                                                                                   | Deprecated | `gpt-audio-1.5`                                            | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-audio`, `gpt-audio-2025-08-28`                                                                                   | Deprecated | `gpt-audio-1.5`                                   | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-audio-2025-08-28/"
   },
@@ -755,7 +803,7 @@
    "version": "",
    "replacement": "gpt-audio-1.5",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-audio-mini`, `gpt-audio-mini-2025-12-15`                                                                         | Deprecated | `gpt-audio-1.5`                                            | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-audio-mini`, `gpt-audio-mini-2025-12-15`                                                                         | Deprecated | `gpt-audio-1.5`                                   | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-audio-mini/"
   },
@@ -767,7 +815,7 @@
    "version": "",
    "replacement": "gpt-audio-1.5",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-audio-mini`, `gpt-audio-mini-2025-12-15`                                                                         | Deprecated | `gpt-audio-1.5`                                            | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-audio-mini`, `gpt-audio-mini-2025-12-15`                                                                         | Deprecated | `gpt-audio-1.5`                                   | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-audio-mini-2025-12-15/"
   },
@@ -779,7 +827,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-realtime`, `gpt-realtime-2025-08-28` | Deprecated | `gpt-realtime-2.1`                                         | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | <a id=\"2026-07-20-legacy-audio-realtime-and-transcription-models\"></a>`gpt-realtime`, `gpt-realtime-2025-08-28` | Deprecated | `gpt-realtime-2.1`                                | Jul 20, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-realtime/"
   },
@@ -791,7 +839,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-realtime`, `gpt-realtime-2025-08-28` | Deprecated | `gpt-realtime-2.1`                                         | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | <a id=\"2026-07-20-legacy-audio-realtime-and-transcription-models\"></a>`gpt-realtime`, `gpt-realtime-2025-08-28` | Deprecated | `gpt-realtime-2.1`                                | Jul 20, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-realtime-2025-08-28/"
   },
@@ -803,7 +851,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-realtime-mini`, `gpt-realtime-mini-2025-12-15`                                                                   | Deprecated | `gpt-realtime-2.1-mini`                                    | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-realtime-mini`, `gpt-realtime-mini-2025-12-15`                                                                   | Deprecated | `gpt-realtime-2.1-mini`                           | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-realtime-mini/"
   },
@@ -815,7 +863,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1-mini",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jan 20, 2027** | `gpt-realtime-mini`, `gpt-realtime-mini-2025-12-15`                                                                   | Deprecated | `gpt-realtime-2.1-mini`                                    | Jul 20, 2026 |",
+   "quote": "| **Jan 20, 2027** | `gpt-realtime-mini`, `gpt-realtime-mini-2025-12-15`                                                                   | Deprecated | `gpt-realtime-2.1-mini`                           | Jul 20, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-realtime-mini-2025-12-15/"
   },
@@ -911,7 +959,7 @@
    "version": "",
    "replacement": "",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Feb 1, 2027**  | `gpt-5.5-cyber-preview`                                                     | Deprecated | The most capable cyber model available to you.             | Nov 5, 2026  |",
+   "quote": "| **Feb 1, 2027**  | <a id=\"2026-11-05-gpt-55-cyber\"></a>`gpt-5.5-cyber-preview`                                                     | Deprecated | The most capable cyber model available to you.    | Nov 5, 2026  |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-5.5-cyber-preview/"
   },
@@ -1067,7 +1115,7 @@
    "version": "",
    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Feb 10, 2027** | `gpt-image-2`, `gpt-image-2-2026-04-21`                                      | Deprecated | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`          | Nov 10, 2026 |",
+   "quote": "| **Feb 10, 2027** | <a id=\"2026-11-10-gpt-image-2\"></a>`gpt-image-2`, `gpt-image-2-2026-04-21`                                      | Deprecated | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` | Nov 10, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-image-2/"
   },
@@ -1079,7 +1127,7 @@
    "version": "",
    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Feb 10, 2027** | `gpt-image-2`, `gpt-image-2-2026-04-21`                                      | Deprecated | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`          | Nov 10, 2026 |",
+   "quote": "| **Feb 10, 2027** | <a id=\"2026-11-10-gpt-image-2\"></a>`gpt-image-2`, `gpt-image-2-2026-04-21`                                      | Deprecated | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` | Nov 10, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-image-2-2026-04-21/"
   },
@@ -1211,7 +1259,7 @@
    "version": "",
    "replacement": "gpt-live-transcribe or gpt-transcribe",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Feb 26, 2027** | `gpt-4o-mini-transcribe`, `gpt-4o-mini-transcribe-2025-12-15`                                                         | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`                  | Aug 26, 2026 |",
+   "quote": "| **Feb 26, 2027** | `gpt-4o-mini-transcribe`, `gpt-4o-mini-transcribe-2025-12-15`                                                         | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`         | Aug 26, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-transcribe/"
   },
@@ -1223,7 +1271,7 @@
    "version": "",
    "replacement": "gpt-live-transcribe or gpt-transcribe",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Feb 26, 2027** | `gpt-4o-mini-transcribe`, `gpt-4o-mini-transcribe-2025-12-15`                                                         | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`                  | Aug 26, 2026 |",
+   "quote": "| **Feb 26, 2027** | `gpt-4o-mini-transcribe`, `gpt-4o-mini-transcribe-2025-12-15`                                                         | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`         | Aug 26, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-mini-transcribe-2025-12-15/"
   },
@@ -1235,7 +1283,7 @@
    "version": "",
    "replacement": "gpt-live-transcribe or gpt-transcribe",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Feb 26, 2027** | `gpt-4o-transcribe`                                                                                                   | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`                  | Aug 26, 2026 |",
+   "quote": "| **Feb 26, 2027** | `gpt-4o-transcribe`                                                                                                   | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`         | Aug 26, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-transcribe/"
   },
@@ -1247,7 +1295,7 @@
    "version": "",
    "replacement": "gpt-live-transcribe or gpt-transcribe",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Feb 26, 2027** | `gpt-4o-transcribe-diarize`                                                                                           | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`                  | Aug 26, 2026 |",
+   "quote": "| **Feb 26, 2027** | `gpt-4o-transcribe-diarize`                                                                                           | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`         | Aug 26, 2026 |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-4o-transcribe-diarize/"
   },
@@ -1259,7 +1307,7 @@
    "version": "",
    "replacement": "gpt-live-transcribe or gpt-transcribe",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Feb 26, 2027** | `whisper-1`                                                         | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`                  | Aug 26, 2026 |",
+   "quote": "| **Feb 26, 2027** | <a id=\"2026-08-26-transcription-models\"></a>`whisper-1`                                                         | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`         | Aug 26, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/whisper-1/"
   },
@@ -1859,7 +1907,7 @@
    "version": "",
    "replacement": "gpt-6.2-sol",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Apr 1, 2027**  | `gpt-5.1`, `gpt-5.1-2025-11-13`                                                                                       | Deprecated | `gpt-6.2-sol`                                              | Oct 1, 2026  |",
+   "quote": "| **Apr 1, 2027**  | `gpt-5.1`, `gpt-5.1-2025-11-13`                                                                                       | Deprecated | `gpt-6.2-sol`                                     | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-5.1/"
   },
@@ -1871,7 +1919,7 @@
    "version": "",
    "replacement": "gpt-6.2-sol",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Apr 1, 2027**  | `gpt-5.1`, `gpt-5.1-2025-11-13`                                                                                       | Deprecated | `gpt-6.2-sol`                                              | Oct 1, 2026  |",
+   "quote": "| **Apr 1, 2027**  | `gpt-5.1`, `gpt-5.1-2025-11-13`                                                                                       | Deprecated | `gpt-6.2-sol`                                     | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-5.1-2025-11-13/"
   },
@@ -1883,7 +1931,7 @@
    "version": "",
    "replacement": "gpt-6.2-sol",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Apr 1, 2027**  | `gpt-5.3-codex`                                          | Deprecated | `gpt-6.2-sol`                                              | Oct 1, 2026  |",
+   "quote": "| **Apr 1, 2027**  | <a id=\"2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano\"></a>`gpt-5.3-codex`                                          | Deprecated | `gpt-6.2-sol`                                     | Oct 1, 2026  |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-5.3-codex/"
   },
@@ -1895,7 +1943,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Apr 1, 2027**  | `gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17`                                                                             | Deprecated | `gpt-6-luna`                                               | Oct 1, 2026  |",
+   "quote": "| **Apr 1, 2027**  | `gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17`                                                                             | Deprecated | `gpt-6-luna`                                      | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-5.4-nano/"
   },
@@ -1907,7 +1955,7 @@
    "version": "",
    "replacement": "gpt-6-luna",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Apr 1, 2027**  | `gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17`                                                                             | Deprecated | `gpt-6-luna`                                               | Oct 1, 2026  |",
+   "quote": "| **Apr 1, 2027**  | `gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17`                                                                             | Deprecated | `gpt-6-luna`                                      | Oct 1, 2026  |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/gpt-5.4-nano-2026-03-17/"
   },
@@ -2531,7 +2579,7 @@
    "version": "",
    "replacement": "gpt-live-1.1",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jun 1, 2027**  | `gpt-live-1`                                                                  | Deprecated | `gpt-live-1.1`                                             | Dec 1, 2026  |",
+   "quote": "| **Jun 1, 2027**  | <a id=\"2026-12-01-gpt-live-1\"></a>`gpt-live-1`                                                                  | Deprecated | `gpt-live-1.1`                                    | Dec 1, 2026  |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-live-1/"
   },
@@ -2543,7 +2591,7 @@
    "version": "",
    "replacement": "gpt-realtime-2.1",
    "source": "https://developers.openai.com/api/docs/deprecations.md",
-   "quote": "| **Jun 1, 2027**  | `gpt-realtime-2`                                                          | Deprecated | `gpt-realtime-2.1`                                         | Dec 1, 2026  |",
+   "quote": "| **Jun 1, 2027**  | <a id=\"2026-12-01-gpt-realtime-2\"></a>`gpt-realtime-2`                                                          | Deprecated | `gpt-realtime-2.1`                                | Dec 1, 2026  |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/gpt-realtime-2/"
   },

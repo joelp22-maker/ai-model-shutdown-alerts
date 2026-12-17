@@ -23,15 +23,15 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 <!-- upcoming:start -->
 
-**As of 17 Dec 2026: 273 dated shutdowns still ahead across 11 providers; 43 in the next 30 days, 116 in the next 90.**
+**As of 17 Dec 2026: 277 dated shutdowns still ahead across 11 providers; 47 in the next 30 days, 120 in the next 90.**
 
 ### One provider only
 
 | Provider | Dated shutdowns ahead | Subscribe |
 |---|---|---|
 | Microsoft Azure / Foundry | 136 | [issue #7](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/7) |
+| OpenAI | 57 | [issue #9](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/9) |
 | AWS Bedrock | 53 | [issue #1](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/1) |
-| OpenAI | 53 | [issue #9](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/9) |
 | Google (Gemini Developer API) | 7 | [issue #4](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/4) |
 | Google (Vertex AI) | 7 | [issue #5](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/5) |
 | Mistral AI | 6 | [issue #8](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/8) |
@@ -78,8 +78,12 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | 2027-01-14 | 28 d | [`gpt-4.1-mini-2025-04-14`](https://referencesource.org/models/gpt-4.1-mini/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-14 | 28 d | [`gpt-4.1-mini-2025-04-14`](https://referencesource.org/models/gpt-4.1-mini-2025-04-14/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-14 | 28 d | [`gpt-4o`](https://referencesource.org/models/gpt-4o/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
+| 2027-01-14 | 28 d | [`gpt-4o`](https://referencesource.org/models/gpt-4o-2024-08-06/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
+| 2027-01-14 | 28 d | [`gpt-4o`](https://referencesource.org/models/gpt-4o-2024-11-20/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
+| 2027-01-14 | 28 d | [`gpt-4o-2024-08-06`](https://referencesource.org/models/gpt-4o/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-14 | 28 d | [`gpt-4o-2024-08-06`](https://referencesource.org/models/gpt-4o-2024-08-06/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-14 | 28 d | [`gpt-4o-2024-08-06`](https://referencesource.org/models/gpt-4o-2024-11-20/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
+| 2027-01-14 | 28 d | [`gpt-4o-2024-11-20`](https://referencesource.org/models/gpt-4o/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-14 | 28 d | [`gpt-4o-2024-11-20`](https://referencesource.org/models/gpt-4o-2024-08-06/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-14 | 28 d | [`gpt-4o-2024-11-20`](https://referencesource.org/models/gpt-4o-2024-11-20/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-01-14 | 28 d | [`gpt-4o-mini`](https://referencesource.org/models/gpt-4o-mini/) | OpenAI | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations.md) |
