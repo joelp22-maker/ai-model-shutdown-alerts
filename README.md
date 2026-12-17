@@ -23,7 +23,7 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 <!-- upcoming:start -->
 
-**As of 17 Dec 2026: 277 dated shutdowns still ahead across 11 providers; 47 in the next 30 days, 120 in the next 90.**
+**As of 17 Dec 2026: 278 dated shutdowns still ahead across 11 providers; 47 in the next 30 days, 120 in the next 90.**
 
 ### One provider only
 
@@ -32,8 +32,8 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | Microsoft Azure / Foundry | 136 | [issue #7](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/7) |
 | OpenAI | 57 | [issue #9](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/9) |
 | AWS Bedrock | 53 | [issue #1](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/1) |
+| Google (Vertex AI) | 8 | [issue #5](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/5) |
 | Google (Gemini Developer API) | 7 | [issue #4](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/4) |
-| Google (Vertex AI) | 7 | [issue #5](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/5) |
 | Mistral AI | 6 | [issue #8](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/8) |
 | IBM watsonx.ai | 5 | [issue #6](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/6) |
 | Databricks | 3 | [issue #11](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/11) |
