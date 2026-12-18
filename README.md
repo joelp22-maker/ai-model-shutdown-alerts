@@ -23,7 +23,7 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 <!-- upcoming:start -->
 
-**As of 18 Dec 2026: 274 dated shutdowns still ahead across 10 providers; 48 in the next 30 days, 116 in the next 90.**
+**As of 18 Dec 2026: 277 dated shutdowns still ahead across 10 providers; 48 in the next 30 days, 122 in the next 90.**
 
 ### One provider only
 
@@ -33,9 +33,9 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | OpenAI | 57 | [issue #9](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/9) |
 | AWS Bedrock | 53 | [issue #1](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/1) |
 | Google (Vertex AI) | 8 | [issue #5](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/5) |
+| Google (Gemini Developer API) | 7 | [issue #4](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/4) |
 | Mistral AI | 6 | [issue #8](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/8) |
 | IBM watsonx.ai | 5 | [issue #6](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/6) |
-| Google (Gemini Developer API) | 4 | [issue #4](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/4) |
 | Databricks | 3 | [issue #11](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/11) |
 | Anthropic | 1 | [issue #2](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/2) |
 | Google (Agent Platform — partner models) | 1 | [issue #3](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/3) |
@@ -119,6 +119,9 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | 2027-01-27 | 40 d | [`model-router`](https://referencesource.org/models/model-router/) | Microsoft Azure / Foundry, version 2025-08-07 |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-01-28 | 41 d | [`gemini-3.6-flash`](https://referencesource.org/models/gemini-3.6-flash/) | Google (Vertex AI) | `gemini-4-hydrogen` | [source](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versioning) |
 | 2027-01-28 | 41 d | [`gemini-3.7-flash`](https://referencesource.org/models/gemini-3.7-flash/) | Google (Vertex AI) | `gemini-4-hydrogen` | [source](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versioning) |
+| 2027-01-30 | 43 d | [`gemini-2.5-flash-preview-tts`](https://referencesource.org/models/gemini-2.5-flash-preview-tts/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
+| 2027-01-30 | 43 d | [`gemini-2.5-pro-preview-tts`](https://referencesource.org/models/gemini-2.5-pro-preview-tts/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
+| 2027-01-30 | 43 d | [`gemini-3.1-flash-tts-preview`](https://referencesource.org/models/gemini-3.1-flash-tts-preview/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
 | 2027-02-01 | 45 d | [`gpt-5.5-cyber-preview`](https://referencesource.org/models/gpt-5.5-cyber-preview/) | OpenAI |  | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-02-02 | 46 d | [`claude-opus-4-6`](https://referencesource.org/models/claude-opus-4-6/) | Microsoft Azure / Foundry, Microsoft Foundry — version 1, hosted on Anthropic infrastructure |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-02-02 | 46 d | [`gpt-chat-latest`](https://referencesource.org/models/gpt-chat-latest/) | Microsoft Azure / Foundry, version 2026-10-07 |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
@@ -149,6 +152,9 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | 2027-02-26 | 70 d | [`gpt-4o-transcribe`](https://referencesource.org/models/gpt-4o-transcribe/) | OpenAI | `gpt-live-transcribe or gpt-transcribe` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-02-26 | 70 d | [`gpt-4o-transcribe-diarize`](https://referencesource.org/models/gpt-4o-transcribe-diarize/) | OpenAI | `gpt-live-transcribe or gpt-transcribe` | [source](https://developers.openai.com/api/docs/deprecations.md) |
 | 2027-02-26 | 70 d | [`whisper-1`](https://referencesource.org/models/whisper-1/) | OpenAI | `gpt-live-transcribe or gpt-transcribe` | [source](https://developers.openai.com/api/docs/deprecations.md) |
+| 2027-03-01 | 73 d | [`gpt-image-1-mini`](https://referencesource.org/models/gpt-image-1-mini/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
+| 2027-03-01 | 73 d | [`gpt-image-1.5`](https://referencesource.org/models/gpt-image-1.5/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
+| 2027-03-01 | 73 d | [`gpt-image-2`](https://referencesource.org/models/gpt-image-2/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-03-02 | 74 d | [`MAI-Thinking-1`](https://referencesource.org/models/mai-thinking-1/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-03-02 | 74 d | [`gpt-audio`](https://referencesource.org/models/gpt-audio/) | Microsoft Azure / Foundry | `gpt-audio-1.5` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-03-02 | 74 d | [`gpt-realtime`](https://referencesource.org/models/gpt-realtime/) | Microsoft Azure / Foundry | `gpt-realtime-2.1` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |

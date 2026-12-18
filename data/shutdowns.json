@@ -904,6 +904,42 @@
    "page": "https://referencesource.org/models/gemini-3.7-flash/"
   },
   {
+   "shutdown": "2027-01-30",
+   "id": "gemini-2.5-flash-preview-tts",
+   "provider": "Google (Gemini Developer API)",
+   "platform": "Gemini Developer API (ai.google.dev)",
+   "version": "",
+   "replacement": "",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "quote": "<tr> <th> `gemini-2.5-flash-preview-tts` </th> <th> May 20, 2025 </th> <th> January 30, 2027 </th> <th> `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts` </th> </tr>",
+   "checked": "2026-12-17",
+   "page": "https://referencesource.org/models/gemini-2.5-flash-preview-tts/"
+  },
+  {
+   "shutdown": "2027-01-30",
+   "id": "gemini-2.5-pro-preview-tts",
+   "provider": "Google (Gemini Developer API)",
+   "platform": "Gemini Developer API (ai.google.dev)",
+   "version": "",
+   "replacement": "",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "quote": "<tr> <td> `gemini-2.5-pro-preview-tts` </td> <td> May 20, 2025 </td> <td> January 30, 2027 </td> <td> `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts` </td> </tr>",
+   "checked": "2026-12-17",
+   "page": "https://referencesource.org/models/gemini-2.5-pro-preview-tts/"
+  },
+  {
+   "shutdown": "2027-01-30",
+   "id": "gemini-3.1-flash-tts-preview",
+   "provider": "Google (Gemini Developer API)",
+   "platform": "Gemini Developer API (ai.google.dev)",
+   "version": "",
+   "replacement": "",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "quote": "<tr> <th> `gemini-3.1-flash-tts-preview` </th> <th> February 26, 2026 </th> <th> January 30, 2027 </th> <th> `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts` </th> </tr>",
+   "checked": "2026-12-17",
+   "page": "https://referencesource.org/models/gemini-3.1-flash-tts-preview/"
+  },
+  {
    "shutdown": "2027-02-01",
    "id": "gpt-5.5-cyber-preview",
    "provider": "OpenAI",
@@ -1262,6 +1298,42 @@
    "quote": "| **Feb 26, 2027** | <a id=\"2026-08-26-transcription-models\"></a>`whisper-1`                                                         | Deprecated | `gpt-live-transcribe` or `gpt-transcribe`         | Aug 26, 2026 |",
    "checked": "2026-12-09",
    "page": "https://referencesource.org/models/whisper-1/"
+  },
+  {
+   "shutdown": "2027-03-01",
+   "id": "gpt-image-1-mini",
+   "provider": "Microsoft Azure / Foundry",
+   "platform": "Azure / Microsoft Foundry",
+   "version": "",
+   "replacement": "",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "| gpt-image-1-mini | 2025-10-06 | GA | 2027-03-01 | — |",
+   "checked": "2026-12-14",
+   "page": "https://referencesource.org/models/gpt-image-1-mini/"
+  },
+  {
+   "shutdown": "2027-03-01",
+   "id": "gpt-image-1.5",
+   "provider": "Microsoft Azure / Foundry",
+   "platform": "Azure / Microsoft Foundry",
+   "version": "",
+   "replacement": "",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "| gpt-image-1.5 | 2025-12-16 | GA | 2027-03-01 | — |",
+   "checked": "2026-12-14",
+   "page": "https://referencesource.org/models/gpt-image-1.5/"
+  },
+  {
+   "shutdown": "2027-03-01",
+   "id": "gpt-image-2",
+   "provider": "Microsoft Azure / Foundry",
+   "platform": "Azure / Microsoft Foundry",
+   "version": "",
+   "replacement": "",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "| gpt-image-2 | 2026-04-21 | GA | 2027-03-01 | — |",
+   "checked": "2026-12-14",
+   "page": "https://referencesource.org/models/gpt-image-2/"
   },
   {
    "shutdown": "2027-03-02",
@@ -2008,18 +2080,6 @@
    "page": "https://referencesource.org/models/gpt-5-pro/"
   },
   {
-   "shutdown": "2027-04-07",
-   "id": "gpt-image-1-mini",
-   "provider": "Microsoft Azure / Foundry",
-   "platform": "Azure / Microsoft Foundry",
-   "version": "",
-   "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-image-1-mini | 2025-10-06 | GA | 2027-04-07 | — |",
-   "checked": "2026-12-14",
-   "page": "https://referencesource.org/models/gpt-image-1-mini/"
-  },
-  {
    "shutdown": "2027-04-08",
    "id": "anthropic.claude-sonnet-4-5-20250929-v1:0",
    "provider": "AWS Bedrock",
@@ -2620,18 +2680,6 @@
    "page": "https://referencesource.org/models/gpt-realtime-mini/"
   },
   {
-   "shutdown": "2027-06-16",
-   "id": "gpt-image-1.5",
-   "provider": "Microsoft Azure / Foundry",
-   "platform": "Azure / Microsoft Foundry",
-   "version": "",
-   "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-image-1.5 | 2025-12-16 | GA | 2027-06-16 | — |",
-   "checked": "2026-12-14",
-   "page": "https://referencesource.org/models/gpt-image-1.5/"
-  },
-  {
    "shutdown": "2027-06-30",
    "id": "claude-sonnet-5",
    "provider": "Microsoft Azure / Foundry",
@@ -2978,18 +3026,6 @@
    "quote": "| grok-4.7 | 1 | GA | 2027-10-05 | — |",
    "checked": "2026-12-14",
    "page": "https://referencesource.org/models/grok-4.7/"
-  },
-  {
-   "shutdown": "2027-10-21",
-   "id": "gpt-image-2",
-   "provider": "Microsoft Azure / Foundry",
-   "platform": "Azure / Microsoft Foundry",
-   "version": "",
-   "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-image-2 | 2026-04-21 | GA | 2027-10-21 | — |",
-   "checked": "2026-12-14",
-   "page": "https://referencesource.org/models/gpt-image-2/"
   },
   {
    "shutdown": "2027-10-26",
