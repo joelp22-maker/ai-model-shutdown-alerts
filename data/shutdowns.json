@@ -4,54 +4,6 @@
  "note": "Dated shutdowns still ahead. Each row is one provider's own statement; quote is the passage on source that says so.",
  "shutdowns": [
   {
-   "shutdown": "2026-12-18",
-   "id": "gemini-2.5-flash-preview-tts",
-   "provider": "Google (Gemini Developer API)",
-   "platform": "Gemini Developer API (ai.google.dev)",
-   "version": "",
-   "replacement": "",
-   "source": "https://aistudio.google.com/docs/deprecations",
-   "quote": "<tr> <th> `gemini-2.5-flash-preview-tts` </th> <th> May 20, 2025 </th> <th> December 18, 2026 </th> <th> `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts` </th> </tr>",
-   "checked": "2026-12-17",
-   "page": "https://referencesource.org/models/gemini-2.5-flash-preview-tts/"
-  },
-  {
-   "shutdown": "2026-12-18",
-   "id": "gemini-2.5-pro-preview-tts",
-   "provider": "Google (Gemini Developer API)",
-   "platform": "Gemini Developer API (ai.google.dev)",
-   "version": "",
-   "replacement": "",
-   "source": "https://aistudio.google.com/docs/deprecations",
-   "quote": "<tr> <td> `gemini-2.5-pro-preview-tts` </td> <td> May 20, 2025 </td> <td> December 18, 2026 </td> <td> `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts` </td> </tr>",
-   "checked": "2026-12-17",
-   "page": "https://referencesource.org/models/gemini-2.5-pro-preview-tts/"
-  },
-  {
-   "shutdown": "2026-12-18",
-   "id": "gemini-3.1-flash-tts-preview",
-   "provider": "Google (Gemini Developer API)",
-   "platform": "Gemini Developer API (ai.google.dev)",
-   "version": "",
-   "replacement": "",
-   "source": "https://aistudio.google.com/docs/deprecations",
-   "quote": "<tr> <th> `gemini-3.1-flash-tts-preview` </th> <th> February 26, 2026 </th> <th> December 18, 2026 </th> <th> `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts` </th> </tr>",
-   "checked": "2026-12-17",
-   "page": "https://referencesource.org/models/gemini-3.1-flash-tts-preview/"
-  },
-  {
-   "shutdown": "2026-12-18",
-   "id": "reflection/Beam-1.0-501B-A23B",
-   "provider": "Together AI",
-   "platform": "Together AI serverless inference",
-   "version": "",
-   "replacement": "thinkingmachines/Inkling-2-Small",
-   "source": "https://docs.together.ai/docs/deprecations.md",
-   "quote": "| 2026-12-18 | `reflection/Beam-1.0-501B-A23B` | `thinkingmachines/Inkling-2-Small` | Yes |",
-   "checked": "2026-12-14",
-   "page": "https://referencesource.org/models/beam-1.0-501b-a23b/"
-  },
-  {
    "shutdown": "2026-12-31",
    "id": "codestral-2508",
    "provider": "Mistral AI",

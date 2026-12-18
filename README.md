@@ -23,7 +23,7 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 
 <!-- upcoming:start -->
 
-**As of 18 Dec 2026: 278 dated shutdowns still ahead across 11 providers; 52 in the next 30 days, 120 in the next 90.**
+**As of 18 Dec 2026: 274 dated shutdowns still ahead across 10 providers; 48 in the next 30 days, 116 in the next 90.**
 
 ### One provider only
 
@@ -33,22 +33,17 @@ To stop, change **Watch** back or press **Unsubscribe** on the issue. We never l
 | OpenAI | 57 | [issue #9](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/9) |
 | AWS Bedrock | 53 | [issue #1](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/1) |
 | Google (Vertex AI) | 8 | [issue #5](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/5) |
-| Google (Gemini Developer API) | 7 | [issue #4](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/4) |
 | Mistral AI | 6 | [issue #8](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/8) |
 | IBM watsonx.ai | 5 | [issue #6](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/6) |
+| Google (Gemini Developer API) | 4 | [issue #4](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/4) |
 | Databricks | 3 | [issue #11](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/11) |
 | Anthropic | 1 | [issue #2](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/2) |
 | Google (Agent Platform — partner models) | 1 | [issue #3](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/3) |
-| Together AI | 1 | [issue #10](https://github.com/joelp22-maker/ai-model-shutdown-alerts/issues/10) |
 
 ### The next 90 days
 
 | Shuts down | In | Model | Where | Replacement named | Provider's page |
 |---|---|---|---|---|---|
-| 2026-12-18 | 0 d | [`gemini-2.5-flash-preview-tts`](https://referencesource.org/models/gemini-2.5-flash-preview-tts/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
-| 2026-12-18 | 0 d | [`gemini-2.5-pro-preview-tts`](https://referencesource.org/models/gemini-2.5-pro-preview-tts/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
-| 2026-12-18 | 0 d | [`gemini-3.1-flash-tts-preview`](https://referencesource.org/models/gemini-3.1-flash-tts-preview/) | Google (Gemini Developer API), Gemini Developer API (ai.google.dev) |  | [source](https://aistudio.google.com/docs/deprecations) |
-| 2026-12-18 | 0 d | [`reflection/Beam-1.0-501B-A23B`](https://referencesource.org/models/beam-1.0-501b-a23b/) | Together AI serverless inference | `thinkingmachines/Inkling-2-Small` | [source](https://docs.together.ai/docs/deprecations.md) |
 | 2026-12-31 | 13 d | [`codestral-2508`](https://referencesource.org/models/codestral-2508/) | Mistral AI |  | [source](https://docs.mistral.ai/getting-started/models/models_overview/) |
 | 2027-01-05 | 18 d | [`FLUX-1.1-pro`](https://referencesource.org/models/flux-1.1-pro/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | 2027-01-05 | 18 d | [`FLUX.1-Kontext-pro`](https://referencesource.org/models/flux.1-kontext-pro/) | Microsoft Azure / Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
