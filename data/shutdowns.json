@@ -2746,9 +2746,9 @@
    "platform": "Azure / Microsoft Foundry",
    "version": "",
    "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-realtime-2.1 | 2026-07-07 | GA | 2027-07-31 | — |",
-   "checked": "2026-12-14",
+   "source": "https://web.archive.org/web/20261214190731id_/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "gpt-realtime-2.1 | 2026-07-07 | GA | 2027-07-31 | — |",
+   "checked": "2026-12-21",
    "page": "https://referencesource.org/models/gpt-realtime-2.1/"
   },
   {
@@ -2758,9 +2758,9 @@
    "platform": "Azure / Microsoft Foundry",
    "version": "",
    "replacement": "",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-realtime-2.1-mini | 2026-07-07 | GA | 2027-07-31 | — |",
-   "checked": "2026-12-14",
+   "source": "https://web.archive.org/web/20261214190731id_/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "gpt-realtime-2.1-mini | 2026-07-07 | GA | 2027-07-31 | — |",
+   "checked": "2026-12-21",
    "page": "https://referencesource.org/models/gpt-realtime-2.1-mini/"
   },
   {
@@ -2842,9 +2842,9 @@
    "platform": "Azure / Microsoft Foundry",
    "version": "",
    "replacement": "gpt-realtime-2.1",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-realtime-1.5 | 2026-02-23 | GA | 2027-08-24 | gpt-realtime-2.1 |",
-   "checked": "2026-12-14",
+   "source": "https://web.archive.org/web/20261214190731id_/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "gpt-realtime-1.5 | 2026-02-23 | GA | 2027-08-24 | gpt-realtime-2.1 |",
+   "checked": "2026-12-21",
    "page": "https://referencesource.org/models/gpt-realtime-1.5/"
   },
   {
@@ -2926,9 +2926,9 @@
    "platform": "Azure / Microsoft Foundry",
    "version": "",
    "replacement": "gpt-live-1.1",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "quote": "| gpt-live-1 | 2026-09-10 | GA | 2027-09-10 | gpt-live-1.1 |",
-   "checked": "2026-12-14",
+   "source": "https://web.archive.org/web/20261214190731id_/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "quote": "gpt-live-1 | 2026-09-10 | GA | 2027-09-10 | gpt-live-1.1 |",
+   "checked": "2026-12-21",
    "page": "https://referencesource.org/models/gpt-live-1/"
   },
   {
